@@ -100,10 +100,6 @@ flagged — which is what an analyst actually needs at triage time.
 
 ![LIME explanation for a BruteForce flow](figures/lime_bruteforce.png)
 
-📁 **[`output_images/`](output_images/)** has all 41 figures from the run in order —
-EDA and class distributions, the correlation heatmap, feature-importance rankings,
-per-model confusion matrices, ROC curves, and the full SHAP set.
-
 ## Repository contents
 
 | Path | What |
@@ -111,7 +107,6 @@ per-model confusion matrices, ROC curves, and the full SHAP set.
 | `final-ids.ipynb` | The complete pipeline notebook, with all outputs preserved |
 | `main.py` | The same code as a runnable script |
 | `figures/` | The five headline figures shown above |
-| `output_images/` | All 41 figures from the canonical run, in order |
 | `requirements.txt` | Python dependencies |
 
 ## Running it
