@@ -1,0 +1,33 @@
+# Python 3.12 (the canonical run used 3.12.13 on a Kaggle notebook)
+
+# core
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+tqdm
+
+# plotting
+matplotlib
+seaborn
+
+# gradient boosting
+xgboost
+lightgbm
+catboost
+
+# imbalance handling (SMOTE arm of the imbalance study)
+imbalanced-learn
+
+# explainability
+shap
+lime
+
+# significance testing (McNemar)
+statsmodels
+
+# deep baselines (CNN1D + SE, BiLSTM). Install the build that matches your CUDA
+# setup from https://pytorch.org if you want GPU; the CPU wheel works too but is
+# slow. Not needed if you set RUN_DL_MODELS = False.
+torch
